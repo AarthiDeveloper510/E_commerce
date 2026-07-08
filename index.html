@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEasy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <div class="logo">ShopEasy</div>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <button id="cart-btn">Cart (<span id="cart-count">0</span>)</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Upgrade Your Style With Smart Shopping</h1>
+        <p>Discover top-quality fashion, gadgets, and essentials at the best price.</p>
+        <a href="#products" class="shop-btn">Shop Now</a>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.pexels.com/photos/994523/pexels-photo-994523.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Shopping products">
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-layout">
+    <section class="products-section" id="products">
+      <h2>Featured Products</h2>
+      <div class="products" id="product-list"></div>
+    </section>
+
+    <aside class="cart-section">
+      <h2>Your Cart</h2>
+      <div id="cart-items"></div>
+      <h3>Total: $<span id="cart-total">0</span></h3>
+      <button id="order-btn">Place Order</button>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
